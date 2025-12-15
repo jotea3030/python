@@ -145,7 +145,7 @@ class Game:
 
 def get_recording(bird_name: str, max_retries: int = 3) -> Optional[Dict]:
     """Fetch a recording from Xeno-canto API."""
-    base_url = "https://xeno-canto.org/api/2/recordings"
+    base_url = "https://xeno-canto.org/api/3/recordings"
     
     # Try quality A first
     qualities = ["A", "B", ""]
